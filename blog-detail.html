@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DB: SELECT meta_title, meta_description FROM pages WHERE slug='blog-detail' -->
+<title>What 25 years offshore taught us about planned shutdowns - Seafort</title>
+<meta name="description" content="Planlı duruşlarda süreyi kaybettiren şey iş değil, hazırlıktır.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;800&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="icon" href="https://seafortservice.com/wp-content/uploads/2025/03/Favicon-03.png">
+</head>
+<body>
+
+<header class="hdr hdr--solid">
+  <div class="wrap hdr__in">
+    <a class="logo" href="index.html" aria-label="Seafort — anasayfa">
+      <img src="https://seafortservice.com/wp-content/uploads/2025/03/LOGO-06-edited-180x45.png"
+           width="180" height="45" alt="Seafort">
+    </a>
+    <button class="burger" id="burger" aria-label="Menü" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav" id="nav">
+      <li class="nav__item"><a class="nav__link" href="index.html">Home</a></li>
+
+      <li class="nav__item has-sub">
+        <a class="nav__link" href="values.html" aria-haspopup="true" aria-expanded="false">About Us
+          <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </a>
+        <div class="sub">
+          <div class="sub__card">
+            <a class="sub__item" href="values.html">
+              <span class="sub__ico"><svg viewBox="0 0 512 512"><path d="M466.5 83.7 274.5 6.7a48 48 0 0 0-37 0l-192 77A24 24 0 0 0 32 106c.6 99.6 41.5 280.7 213.6 363.2a24 24 0 0 0 20.8 0C438.5 386.7 479.4 205.6 480 106a24 24 0 0 0-13.5-22.3zM256 446.8V64.5l171.8 68.8c-3.3 89.4-41.6 235.1-171.8 313.5z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">Values</span>
+                <span class="sub__desc">Kurumsal değerlerimiz</span>
+              </span>
+            </a>
+            <a class="sub__item" href="manpower-team.html">
+              <span class="sub__ico"><svg viewBox="0 0 640 512"><path d="M96 128a64 64 0 1 1 128 0 64 64 0 0 1-128 0zm256 0a64 64 0 1 1 128 0 64 64 0 0 1-128 0zM0 358a102 102 0 0 1 102-102h44a101 101 0 0 1 53 15 145 145 0 0 0-45 89H26a26 26 0 0 1-26-26zm432 2a145 145 0 0 0-45-89 101 101 0 0 1 53-15h44a102 102 0 0 1 102 102 26 26 0 0 1-26 26H432zM320 288a96 96 0 1 0 0-192 96 96 0 0 0 0 192zm-48 32h96a112 112 0 0 1 112 112 32 32 0 0 1-32 32H192a32 32 0 0 1-32-32 112 112 0 0 1 112-112z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">Manpower &amp; Team</span>
+                <span class="sub__desc">400+ nitelikli çalışan</span>
+              </span>
+            </a>
+            <a class="sub__item" href="filyos.html">
+              <span class="sub__ico"><svg viewBox="0 0 384 512"><path d="M192 0C86 0 0 86 0 192c0 87 116 243 168 307a30 30 0 0 0 48 0c52-64 168-220 168-307C384 86 298 0 192 0zm0 272a80 80 0 1 1 0-160 80 80 0 0 1 0 160z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">Filyos</span>
+                <span class="sub__desc">Üs limanımız ve tesisler</span>
+              </span>
+            </a>
+            <a class="sub__item" href="references.html">
+              <span class="sub__ico"><svg viewBox="0 0 576 512"><path d="M316 12l68 138 152 22c26 4 37 36 18 55L444 335l26 152c5 26-23 46-46 34l-136-72-136 72c-23 12-51-8-46-34l26-152L23 227c-19-19-8-51 18-55l152-22L261 12c12-24 44-24 55 0z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">References</span>
+                <span class="sub__desc">Birlikte çalıştığımız markalar</span>
+              </span>
+            </a>
+            <div class="sub__foot"><span>25+ yıllık deniz tecrübesi</span><a href="filyos.html">Tesisleri gör &rarr;</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="nav__item has-sub">
+        <a class="nav__link" href="maintenance-repair.html" aria-haspopup="true" aria-expanded="false">Services
+          <svg class="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>
+        </a>
+        <div class="sub">
+          <div class="sub__card">
+            <a class="sub__item" href="maintenance-repair.html">
+              <span class="sub__ico"><svg viewBox="0 0 512 512"><path d="M501 396 384 279a96 96 0 0 0-85-14L192 158V96L64 0 0 64l96 128h62l107 107a96 96 0 0 0 14 85l117 117a37 37 0 0 0 53 0l52-53a37 37 0 0 0 0-52z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">Maintenance Repair</span>
+                <span class="sub__desc">Bakım, onarım ve yenileme</span>
+              </span>
+            </a>
+            <a class="sub__item" href="ship-construction.html">
+              <span class="sub__ico"><svg viewBox="0 0 640 512"><path d="M96 224h448l-64-96H160l-64 96zm544 64H0l52 156a64 64 0 0 0 60 44h416a64 64 0 0 0 60-44l52-156zM320 0a32 32 0 0 1 32 32v64h-64V32A32 32 0 0 1 320 0z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">Ship Construction</span>
+                <span class="sub__desc">İmalat ve devreye alma</span>
+              </span>
+            </a>
+            <a class="sub__item" href="ship-supply.html">
+              <span class="sub__ico"><svg viewBox="0 0 640 512"><path d="M624 352h-16V244c0-13-5-25-14-34L494 110c-9-9-21-14-34-14h-44V48c0-26-21-48-48-48H48C21 0 0 22 0 48v320c0 26 21 48 48 48h16a96 96 0 0 0 192 0h128a96 96 0 0 0 192 0h48c9 0 16-7 16-16v-32c0-9-7-16-16-16zM160 464a48 48 0 1 1 0-96 48 48 0 0 1 0 96zm320 0a48 48 0 1 1 0-96 48 48 0 0 1 0 96zm80-208H416V144h44l100 100v12z"/></svg></span>
+              <span class="sub__txt">
+                <span class="sub__ttl">Ship Supply</span>
+                <span class="sub__desc">Kumanya, yedek parça, ekipman</span>
+              </span>
+            </a>
+            <div class="sub__foot"><span>7/24 acil müdahale ekibi</span><a href="contact.html">Teklif al &rarr;</a></div>
+          </div>
+        </div>
+      </li>
+
+      <li class="nav__item"><a class="nav__link" href="blog.html">Blog</a></li>
+      <li class="nav__item"><a class="nav__link" href="contact.html">Careers</a></li>
+      <li class="nav__cta"><a class="btn" href="contact.html">Get A Quote</a></li>
+    </ul>
+    <a class="btn" href="contact.html">Get A Quote</a>
+  </div>
+</header>
+
+<main>
+  <div class="progress" id="progress"></div>
+
+  <article class="article" id="article-body">
+    <!-- ══════════ VERİTABANI · YAZI ══════════
+         SELECT p.*, c.name AS category, c.slug AS category_slug,
+                u.full_name AS author, u.avatar AS author_avatar
+         FROM posts p
+         LEFT JOIN categories c ON c.id = p.category_id
+         LEFT JOIN users u      ON u.id = p.author_id
+         WHERE p.slug = ? AND p.status='published' LIMIT 1;
+
+         Görüntülenme : UPDATE posts SET view_count = view_count + 1 WHERE id = ?;
+         SEO          : <title> = meta_title ?: title,  meta_description = excerpt
+         ═══════════════════════════════════════ -->
+    <header class="article__head">
+      <p class="crumb" style="color:#8a969c">
+        <a href="index.html" style="color:#727272">Home</a> /
+        <a href="blog.html" style="color:#727272">Blog</a> / Technical
+      </p>
+      <h1>What 25 years offshore taught us about planned shutdowns</h1>
+      <div class="meta">
+        <span class="cat">Technical</span><i class="sep"></i>
+        <time datetime="2026-02-20">20 Şubat 2026</time><i class="sep"></i>
+        <span>8 dk okuma</span>
+      </div>
+    </header>
+
+    <div class="article__cover">
+      <div><!-- DB: posts.cover_image --></div>
+    </div>
+
+    <!-- ══════════ VERİTABANI · İÇERİK ══════════
+         posts.body  →  zengin metin editöründen gelen HTML.
+         Editörde izin verilecek etiketler: h2 h3 p ul ol li a strong em
+         blockquote img figure figcaption table.
+         Kaydederken HTML Purifier / sanitize-html'den geçirin (XSS).
+         ═════════════════════════════════════════ -->
+    <div class="prose">
+      <p>Duruş süresini uzatan şey nadiren işin kendisidir. Kaynak metrajı bellidir, sac
+         kalınlığı bellidir, ekip bellidir. Program çoğu zaman hazırlıkta kaybedilir.</p>
+
+      <h2>Hazırlık işin yarısıdır</h2>
+      <p>Mobilizasyondan önce kapsamın yazılı olması, malzemenin sahada olması ve prosedürün
+         onaylanmış olması gerekir. Bu üçünden biri eksikse takvim tutmaz.</p>
+      <ul>
+        <li>Kapsam ve metot beyanı — mobilizasyondan önce</li>
+        <li>Sac, elektrot ve sarf malzemesi — sahada, sayılmış</li>
+        <li>Sınıf onaylı kaynak prosedürü ve kaynakçı sertifikaları</li>
+      </ul>
+
+      <blockquote>Beklemede geçen bir vardiya, çalışılan iki vardiyaya mal olur.</blockquote>
+
+      <h2>Vardiya planı</h2>
+      <p>İki vardiya çoğu iş için yeterlidir. Üçüncü vardiya hata oranını yükseltir ve
+         genellikle ertesi gün yapılan düzeltmeyle kazanılan süreyi geri verir.</p>
+
+      <h3>Raporlama</h3>
+      <p>Günlük fotoğraflı ilerleme raporu, işin sonunda tartışma bırakmaz. Sörveyör de
+         armatör de aynı belgeyi görür.</p>
+    </div>
+
+    <!-- Yazı içi dönüşüm — bu bir satış sitesi, her yazı teklife bağlanmalı -->
+    <div class="cta-inline">
+      <div>
+        <h3>Planlı duruşunuz mu var?</h3>
+        <p>Kapsamı gönderin, bir iş günü içinde yazılı teklif ve takvim çıkaralım.</p>
+      </div>
+      <a class="btn" href="contact.html">Get a quote</a>
+    </div>
+
+    <!-- DB: SELECT t.name,t.slug FROM tags t
+              JOIN post_tags pt ON pt.tag_id=t.id WHERE pt.post_id=? -->
+    <div class="tags">
+      <a href="blog.html">shutdown</a><a href="blog.html">steel renewal</a>
+      <a href="blog.html">planning</a><a href="blog.html">class</a>
+    </div>
+
+    <div class="share">
+      <b>Paylaş</b>
+      <a href="#" aria-label="LinkedIn'de paylaş"><svg viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a>
+      <a href="#" aria-label="E-posta ile gönder"><svg viewBox="0 0 512 512"><path d="M502 190c4-3 10 0 10 5v217c0 27-21 48-48 48H48c-27 0-48-21-48-48V195c0-5 6-8 10-5 22 18 52 40 154 114 21 15 57 48 92 47 36 1 72-32 92-47 102-74 132-96 154-114zM256 320c23 1 56-29 73-41 133-97 143-105 173-129 6-4 9-11 9-18v-20c0-27-21-48-48-48H48C21 64 0 85 0 112v20c0 7 3 14 9 18 30 24 40 32 173 129 17 12 50 42 74 41z"/></svg></a>
+      <a href="#" aria-label="Bağlantıyı kopyala"><svg viewBox="0 0 640 512"><path d="M172 116a132 132 0 0 1 187 0 132 132 0 0 1 0 187l-42 42a44 44 0 0 1-62-62l42-42a44 44 0 1 0-62-62l-42 42a44 44 0 0 1-62-62zM468 396a132 132 0 0 1-187 0 132 132 0 0 1 0-187l42-42a44 44 0 0 1 62 62l-42 42a44 44 0 1 0 62 62l42-42a44 44 0 0 1 62 62z"/></svg></a>
+    </div>
+
+    <!-- DB: users.full_name / users.avatar / users.bio -->
+    <div class="authorbox">
+      <div class="authorbox__ph"></div>
+      <div><b>Yazar adı</b><span>Pozisyon · Seafort</span></div>
+    </div>
+
+    <!-- DB: önceki/sonraki yazı
+         SELECT title,slug FROM posts WHERE status='published'
+           AND published_at < ? ORDER BY published_at DESC LIMIT 1;   (önceki)
+         SELECT title,slug FROM posts WHERE status='published'
+           AND published_at > ? ORDER BY published_at ASC  LIMIT 1;   (sonraki) -->
+    <nav class="prevnext" aria-label="Yazılar arası gezinme">
+      <a href="blog-detail.html"><small>&larr; Önceki yazı</small>
+        <b>Confined space entry: the five checks we never skip</b></a>
+      <a class="nx" href="blog-detail.html"><small>Sonraki yazı &rarr;</small>
+        <b>Choosing the right coating system for splash-zone repair</b></a>
+    </nav>
+  </article>
+
+  <section class="sec sec--white">
+    <div class="wrap">
+      <div class="sec__head"><h2>Related posts</h2></div>
+      <!-- DB: aynı kategoriden, bu yazı hariç, en yeni 3 kayıt
+           SELECT ... FROM posts WHERE category_id=? AND id<>? AND status='published'
+           ORDER BY published_at DESC LIMIT 3; -->
+      <div class="posts">
+        <article class="post"><div class="post__ph"></div><div class="post__b">
+          <div class="meta"><span class="cat">Technical</span><i class="sep"></i>
+            <time datetime="2026-01-03">03 Ocak 2026</time></div>
+          <h3><a href="blog-detail.html">Choosing the right coating system for splash-zone repair</a></h3>
+          <p>Yüzey hazırlığı, kuru film kalınlığı ve sıcaklık penceresi.</p></div></article>
+        <article class="post"><div class="post__ph"></div><div class="post__b">
+          <div class="meta"><span class="cat">Projects</span><i class="sep"></i>
+            <time datetime="2026-01-28">28 Ocak 2026</time></div>
+          <h3><a href="blog-detail.html">48-hour steel renewal on a jack-up in Marmaris</a></h3>
+          <p>Planlı duruşu uzatmadan 12 ton sac yenileme.</p></div></article>
+        <article class="post"><div class="post__ph"></div><div class="post__b">
+          <div class="meta"><span class="cat">Safety</span><i class="sep"></i>
+            <time datetime="2026-01-15">15 Ocak 2026</time></div>
+          <h3><a href="blog-detail.html">Confined space entry: the five checks we never skip</a></h3>
+          <p>Gaz ölçümü, gözcü, kurtarma planı ve iptal kriterleri.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="ftr">
+  <!-- ══════════ VERİTABANI ══════════
+       Tablo : settings  (anahtar/değer)
+       Sorgu : SELECT setting_key, setting_value FROM settings;
+       Alanlar: footer_logo, social_linkedin, social_youtube,
+                social_instagram, social_facebook, copyright_text
+       ═══════════════════════════════ -->
+  <div class="ftr__grid">
+    <div class="ftr__logo">
+      <img src="https://seafortservice.com/wp-content/uploads/2025/03/LOGO-08-black-footer.png"
+           alt="Seafort" loading="lazy">
+    </div>
+    <ul class="ftr__menu">
+      <!-- DB: SELECT * FROM menu_items WHERE menu='footer' AND is_active=1 ORDER BY sort_order -->
+      <li><a href="maintenance-repair.html">Maintenance Repair</a></li>
+      <li><a href="ship-construction.html">Ship Construction</a></li>
+      <li><a href="ship-supply.html">Ship Supply</a></li>
+    </ul>
+    <div class="social">
+      <a href="https://linkedin.com/company/seafort-service" target="_blank" rel="noopener" aria-label="Linkedin"><svg viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg></a>
+      <a href="https://www.youtube.com/@SeafortService" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 576 512"><path d="M549.7 124.1c-6.3-23.7-24.8-42.3-48.3-48.6C458.8 64 288 64 288 64S117.2 64 74.6 75.5c-23.5 6.3-42 24.9-48.3 48.6C14.9 167 14.9 256.4 14.9 256.4s0 89.4 11.4 132.3c6.3 23.7 24.8 41.5 48.3 47.8C117.2 448 288 448 288 448s170.8 0 213.4-11.5c23.5-6.3 42-24.1 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zm-317.5 213.5V175.2l142.7 81.2-142.7 81.2z"/></svg></a>
+      <a href="https://www.instagram.com/seafortservice" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 448 512"><path d="M224 202.7A53.3 53.3 0 1 0 277.4 256 53.4 53.4 0 0 0 224 202.7zm124.7-41a54 54 0 0 0-30.4-30.4c-21-8.3-71-6.4-94.3-6.4s-73.2-1.9-94.3 6.4a54 54 0 0 0-30.4 30.4c-8.3 21-6.4 71-6.4 94.3s-1.9 73.3 6.4 94.3a54 54 0 0 0 30.4 30.4c21 8.3 71 6.4 94.3 6.4s73.2 1.9 94.3-6.4a54 54 0 0 0 30.4-30.4c8.4-21 6.4-71 6.4-94.3s2-73.3-6.4-94.3zM224 338a82 82 0 1 1 82-82 81.9 81.9 0 0 1-82 82zm85.4-148.3a19.1 19.1 0 1 1 19.1-19.1 19.1 19.1 0 0 1-19.1 19.1zM400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h352a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48zm-17.1 290c-1.3 25.6-7.1 48.3-25.9 67s-41.4 24.6-67 25.9c-26.4 1.5-105.6 1.5-132 0-25.6-1.3-48.3-7.2-67-25.9s-24.6-41.4-25.8-67c-1.5-26.4-1.5-105.6 0-132 1.3-25.6 7.1-48.3 25.8-67s41.5-24.6 67-25.8c26.4-1.5 105.6-1.5 132 0 25.6 1.3 48.3 7.2 67 25.9s24.6 41.4 25.9 67c1.5 26.4 1.5 105.5 0 131.9z"/></svg></a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 448 512"><path d="M400 32H48A48 48 0 0 0 0 80v352a48 48 0 0 0 48 48h137.2V327.7h-63V256h63v-54.6c0-62.2 37-96.5 93.7-96.5 27.1 0 55.5 4.8 55.5 4.8v61h-31.3c-30.8 0-40.4 19.1-40.4 38.7V256h68.8l-11 71.7h-57.8V480H400a48 48 0 0 0 48-48V80a48 48 0 0 0-48-48z"/></svg></a>
+    </div>
+  </div>
+  <div class="ftr__bot">
+    <div class="wrap">
+      <span>&copy; Seafort. All Rights Reserved 2026</span>
+      <span>Offshore-Repair and Maintenance Ship Services 24h/7days</span>
+    </div>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="Yukarı çık">
+  <svg viewBox="0 0 26 17"><path d="M.5 14.2 13 1.7l12.5 12.5-2.5 2.5-10-10-10 10z"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
